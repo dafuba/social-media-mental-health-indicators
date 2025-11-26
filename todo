@@ -1,0 +1,6 @@
+✅ Writing the complete preprocessing code
+✅ Splitting the data into train/test
+✅ Encoding categorical features
+✅ Building several ML models (Logistic Regression, RandomForest, XGBoost, etc.)
+✅ Evaluating accuracy, confusion matrix, and classification report
+✅ Plotting correlations and feature importance
